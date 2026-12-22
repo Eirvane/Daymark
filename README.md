@@ -2,16 +2,6 @@
 
 > 基于 **Material Design 3 Expressive** 的极简计划打卡与专注看板 —— 本地优先的 Web 应用，外加一层轻量 Android WebView 套壳。
 
-<p align="center">
-  <img src="docs/screenshots/desktop-overview.png" alt="Daymark 概览（1280×800）" width="820" />
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/mobile-overview.png" alt="Daymark 移动端（390×844）" width="230" />
-  &nbsp;&nbsp;
-  <img src="docs/screenshots/desktop-settings.png" alt="Daymark 设置页（780px 居中）" width="520" />
-</p>
-
 ---
 
 ## 简介
@@ -95,7 +85,6 @@ Daymark/
 │     │  └─ Reminders.kt            # AlarmManager / 通知渠道 / 开机恢复
 │     └─ res/                       # 主题、图标、应用名 Daymark
 ├─ scripts/verify-daymark-v22.mjs   # 无头浏览器验收脚本（双视口）
-├─ docs/screenshots/                # README 截图
 └─ README.md
 ```
 
