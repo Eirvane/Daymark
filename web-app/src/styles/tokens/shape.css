@@ -1,0 +1,55 @@
+/* ============================================================================
+ * Shape / spacing / elevation tokens
+ * From M3: corner 10 阶 0/4/8/12/16/20/28/32/48/full（tokens.md）
+ * From M3: elevation 0/1/3/6/8/12dp（tokens.md）
+ * My design decision (not in M3): 阴影的具体 blur/spread 组合与 spacing 阶梯，
+ *   因为 M3 的 surface 是 tone-based，阴影仅作层次辅助，数值未在规范中给出。
+ * ========================================================================== */
+
+:root {
+  --md-sys-shape-corner-none: 0;
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-large-increased: 20px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-extra-large-increased: 32px;
+  --md-sys-shape-corner-extra-extra-large: 48px;
+  --md-sys-shape-corner-full: 9999px;
+
+  --md-sys-spacing-1: 4px;
+  --md-sys-spacing-2: 8px;
+  --md-sys-spacing-3: 12px;
+  --md-sys-spacing-4: 16px;
+  --md-sys-spacing-5: 20px;
+  --md-sys-spacing-6: 24px;
+  --md-sys-spacing-7: 28px;
+  --md-sys-spacing-8: 32px;
+  --md-sys-spacing-10: 40px;
+  --md-sys-spacing-12: 48px;
+
+  /* 断点：From M3 compact <600 / medium 600-839 / expanded 840-1199 / large 1200-1599 / xl 1600+ */
+  --md-sys-window-compact: 600px;
+  --md-sys-window-medium: 840px;
+  --md-sys-window-expanded: 1200px;
+  --md-sys-window-large: 1600px;
+
+  /* My design decision (not in M3): 页面留白随断点 16 / 24 */
+  --app-margin: 16px;
+  --app-gap: 16px;
+
+  --md-sys-elevation-0: none;
+  --md-sys-elevation-1: 0 1px 2px rgba(0, 0, 0, 0.16), 0 1px 3px 1px rgba(0, 0, 0, 0.08);
+  --md-sys-elevation-2: 0 1px 2px rgba(0, 0, 0, 0.16), 0 2px 6px 2px rgba(0, 0, 0, 0.1);
+  --md-sys-elevation-3: 0 4px 8px 3px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.18);
+  --md-sys-elevation-4: 0 6px 10px 4px rgba(0, 0, 0, 0.13), 0 2px 3px rgba(0, 0, 0, 0.18);
+  --md-sys-elevation-5: 0 8px 12px 6px rgba(0, 0, 0, 0.14), 0 4px 4px rgba(0, 0, 0, 0.18);
+}
+
+@media (min-width: 840px) {
+  :root {
+    --app-margin: 24px;
+    --app-gap: 24px;
+  }
+}

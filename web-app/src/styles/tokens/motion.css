@@ -1,0 +1,37 @@
+/* ============================================================================
+ * Motion tokens
+ * From M3: Expressive 方案（默认）
+ *   spatial: default damping 0.8 / stiffness 380；fast 0.6 / 800；slow 0.8 / 200
+ *   effects: 全部 damping 1.0（不允许过冲）
+ * Web 无 spring API 时，按 tokens.md 的 sanctioned 换算表降级为 cubic-bezier + duration。
+ * 该降级仅用于「无中断、无手势」的动画 —— From M3 platforms 说明。
+ * My design decision (not in M3): 交错/编排时序未在 M3 发布，全部由 JS 侧按 24ms 递增，
+ *   属项目级决策，不冒充官方数值。
+ * ========================================================================== */
+
+:root {
+  --md-sys-motion-easing-expressive-fast-spatial: cubic-bezier(0.42, 1.67, 0.21, 0.9);
+  --md-sys-motion-duration-expressive-fast-spatial: 350ms;
+  --md-sys-motion-easing-expressive-default-spatial: cubic-bezier(0.38, 1.21, 0.22, 1);
+  --md-sys-motion-duration-expressive-default-spatial: 500ms;
+  --md-sys-motion-easing-expressive-slow-spatial: cubic-bezier(0.39, 1.29, 0.35, 0.98);
+  --md-sys-motion-duration-expressive-slow-spatial: 650ms;
+
+  --md-sys-motion-easing-expressive-fast-effects: cubic-bezier(0.31, 0.94, 0.34, 1);
+  --md-sys-motion-duration-expressive-fast-effects: 150ms;
+  --md-sys-motion-easing-expressive-default-effects: cubic-bezier(0.34, 0.8, 0.34, 1);
+  --md-sys-motion-duration-expressive-default-effects: 200ms;
+  --md-sys-motion-easing-expressive-slow-effects: cubic-bezier(0.34, 0.88, 0.34, 1);
+  --md-sys-motion-duration-expressive-slow-effects: 300ms;
+
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-duration-short-2: 100ms;
+  --md-sys-motion-duration-short-4: 200ms;
+  --md-sys-motion-duration-medium-2: 300ms;
+
+  --motion-spatial-fast: var(--md-sys-motion-duration-expressive-fast-spatial) var(--md-sys-motion-easing-expressive-fast-spatial);
+  --motion-spatial: var(--md-sys-motion-duration-expressive-default-spatial) var(--md-sys-motion-easing-expressive-default-spatial);
+  --motion-spatial-slow: var(--md-sys-motion-duration-expressive-slow-spatial) var(--md-sys-motion-easing-expressive-slow-spatial);
+  --motion-effects-fast: var(--md-sys-motion-duration-expressive-fast-effects) var(--md-sys-motion-easing-expressive-fast-effects);
+  --motion-effects: var(--md-sys-motion-duration-expressive-default-effects) var(--md-sys-motion-easing-expressive-default-effects);
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 与 web-app 首帧 surface 对齐，避免启动白/黑闪 -->
+    <color name="shell_surface">#FBF8FF</color>
+    <color name="shell_surface_dark">#131318</color>
+    <color name="shell_scrim">#00000000</color>
+</resources>

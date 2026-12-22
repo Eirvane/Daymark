@@ -1,0 +1,51 @@
+# 依赖与构建产物
+node_modules/
+web-app/dist/
+dist/
+dist-old*/
+
+# Android / Gradle
+android-shell/.gradle/
+android-shell/build/
+android-shell/app/build/
+android-shell/.idea/
+android-shell/.kotlin/
+android-shell/local.properties
+android-shell/app/release/
+android-shell/app/debug/
+*.iml
+*.hprof
+
+# 打包产物（APK 不入库）
+*.apk
+*.aab
+*.ap_
+
+# 本地备份与验收截图
+backups/
+verify-shots*/
+*.log
+
+# 历史草稿 / 旧工程 / 参考素材（不属于 Daymark 仓库）
+/App/
+/Planner/
+/pic/
+/.tools/
+/.workbuddy/
+/审查.md
+
+# 编辑器与系统临时文件
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# 内部迭代执行手册（不随仓库发布）
+「计划表」*.md
+计划表_*.md
+Daymark（计划表）V2.2_*.md
+
+# 由 web-app/dist 同步生成的 WebView 资源（构建产物，不入库）
+android-shell/app/src/main/assets/www/

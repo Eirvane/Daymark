@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- WebView 的 IndexedDB 位于 app_webview 目录，允许随系统备份 -->
+    <include domain="database" path="." />
+    <include domain="file" path="app_webview/" />
+</full-backup-content>
